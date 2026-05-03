@@ -1,0 +1,3 @@
+*.txt
+*.json
+!sus2.json
